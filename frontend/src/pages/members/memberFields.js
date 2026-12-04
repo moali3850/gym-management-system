@@ -1,0 +1,15 @@
+export const memberFields = (t, e, creating) => [
+  { name: 'photo', label: t('field.upload_photo'), type: 'image' },
+  { name: 'full_name', label: t('field.full_name'), required: true },
+  { name: 'phone', label: t('field.phone'), type: 'tel' },
+  { name: 'email', label: t('field.email'), type: 'email' },
+  { name: 'gender', label: t('field.gender'), type: 'select', emptyLabel: '—', options: [{ value: 'male', label: e('male') }, { value: 'female', label: e('female') }] },
+  { name: 'date_of_birth', label: t('field.dob'), type: 'date' },
+  { name: 'join_date', label: t('field.join_date'), type: 'date' },
+  { name: 'status', label: t('field.status'), type: 'select', required: true, options: ['active', 'inactive', 'suspended'].map((s) => ({ value: s, label: e(s) })) },
+  { name: 'address', label: t('field.address'), span: 2 },
+  { name: 'emergency_contact_name', label: t('field.emergency_name') },
+  { name: 'emergency_contact_phone', label: t('field.emergency_phone'), type: 'tel' },
+  { name: 'password', label: creating ? t('member.login_password') : t('member.reset_password'), type: 'password', span: 2, hint: creating ? t('member.login_hint') : t('member.reset_hint') },
+  { name: 'notes', label: t('field.notes'), type: 'textarea' },
+];

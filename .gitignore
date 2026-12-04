@@ -1,0 +1,42 @@
+node_modules/
+.env
+.env.*
+!.env.example
+!.env.test.example
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+backend/uploads/*
+!backend/uploads/*/
+backend/uploads/*/*
+!backend/uploads/*/.gitkeep
+*.zip
+# Dependencies
+node_modules/
+
+# Vercel
+.vercel/
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+
+# Database backups
+*.dump
+*.bak
+*.sqlite
+*.sqlite3
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.test.example
